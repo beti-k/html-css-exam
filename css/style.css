@@ -79,6 +79,10 @@ textarea {
     color: #222222;
 }
 
+.burger{
+    display: none;
+}
+
 .signIn-link {
     width: 160px;
     height: 49.6px;
@@ -106,7 +110,6 @@ textarea {
 
     display: flex;
     align-items: center;
-    justify-content: space-between;
     gap: 49px;
 
     margin-top: 95.68px;
@@ -250,7 +253,6 @@ textarea {
 
 .section3 {
     width: 100%;
-    /* margin: auto; */
 }
 
 .section3-content {
